@@ -2,7 +2,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "Your destination is 2 miles ahead. It has been 2 miles ahead for 40 minutes. Great job!";
+// Pass 2: one spoken line, a concrete number, and the punchline is the unit's cheerful confidence.
+const LINE = "Your destination is 2 miles ahead, same as an hour ago. We're making great time!";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 if (LINE.includes("\n") || LINE.length < 1 || LINE.length > 200) throw new Error("line must be one line of 1-200 chars");
